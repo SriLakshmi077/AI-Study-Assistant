@@ -1,5 +1,5 @@
 import streamlit as st
-from google.genai import genai
+from google import genai
 
 # -------------------------
 # PAGE SETTINGS
