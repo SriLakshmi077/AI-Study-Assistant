@@ -1,30 +1,36 @@
 # 🤖 AI Study Assistant
 
-An AI-powered study assistant designed to help students learn topics easily.
+An AI-powered study assistant built using Python, Streamlit, and Google Gemini AI.
 
 ## 🚀 Features
 
-- 📚 Study Plan
-- 💡 Quick Explanation
-- 📝 Key Points
-- ❓ Practice Questions
-- 🧠 Quiz Practice
-- 📊 Study Progress Tracking
+- Enter any study topic
+- Generate AI-powered study material
+- Easy-to-understand explanations
+- Useful for exam preparation
+- Supports different subjects and topics
 
 ## 🛠️ Technologies Used
 
 - Python
 - Streamlit
+- Google Gemini AI
+- Git & GitHub
 
 ## ▶️ How to Run
 
-1. Install Python
-2. Install required packages:
-   `pip install -r requirements.txt`
-3. Run the application:
-   `python -m streamlit run app.py`
+1. Install the required dependencies.
+2. Add your Gemini API key using Streamlit Secrets.
+3. Run the Streamlit application.
 
-## 🎯 Purpose
+## 📚 Example Topics
 
-This project helps students understand study topics, practice questions,
-take quizzes, and track their study progress in one place.
+- Dijkstra Algorithm
+- Operating Systems
+- Java OOPs
+- DBMS
+- Data Structures
+
+## 🎯 Project Goal
+
+The goal of this project is to help students quickly generate understandable study material for different academic topics using AI.
